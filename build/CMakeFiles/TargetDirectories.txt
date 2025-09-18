@@ -1,0 +1,3 @@
+/home/usman/Documents/tasks/GamingWorld/build/CMakeFiles/GAMINGWORLD.dir
+/home/usman/Documents/tasks/GamingWorld/build/CMakeFiles/edit_cache.dir
+/home/usman/Documents/tasks/GamingWorld/build/CMakeFiles/rebuild_cache.dir
